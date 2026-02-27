@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BONFIRE | Soulsborne Quest</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700;900&family=IM+Fell+English+SC&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Loading Screen - Bonfire kindling effect -->
+    <div id="loading-overlay" class="loading-overlay">
+        <div class="bonfire-container">
+            <div class="bonfire">
+                <div class="flame flame1"></div>
+                <div class="flame flame2"></div>
+                <div class="flame flame3"></div>
+                <div class="ember"></div>
+                <div class="wood wood1"></div>
+                <div class="wood wood2"></div>
+            </div>
+            <div class="loading-text">
+                <p class="kindling">Kindling the bonfire...</p>
+                <p class="subtitle">"Rest at the bonfire to replenish your strength"</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Fixed HUD - Soulsborne Style -->
+    <div class="hud" id="hud">
+        <div class="hud-border">
+            <div class="hud-content">
+                <div class="hud-item">
+                    <span class="hud-icon">📏</span>
+                    <span class="hud-label">WIDTH</span>
+                    <span class="hud-value" id="width-display">0</span>
+                    <span class="hud-unit">px</span>
+                </div>
+                <div class="hud-divider"></div>
+                <div class="hud-item">
+                    <span class="hud-icon">📐</span>
+                    <span class="hud-label">HEIGHT</span>
+                    <span class="hud-value" id="height-display">0</span>
+                    <span class="hud-unit">px</span>
+                </div>
+                <div class="hud-divider"></div>
+                <div class="hud-item">
+                    <span class="hud-icon">⚔️</span>
+                    <span class="hud-label">REALM</span>
+                    <span class="hud-value" id="device-display">Unknown</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Progress Bar - Estus Flask fill effect -->
+    <div class="estus-container">
+        <div class="estus-label">
+            <span class="estus-icon">🧪</span>
+            <span class="estus-text">ESTUS</span>
+        </div>
+        <div class="estus-bar-bg">
+            <div class="estus-fill" id="progress-bar"></div>
+        </div>
+        <div class="estus-percentage" id="estus-percentage">0%</div>
+    </div>
+
+    <!-- Main Content - The Pilgrimage -->
+    <main class="content" id="content">
+        <!-- Hero Section - Firelink Shrine -->
+        <section id="hero" class="section hero-section">
+            <div class="hero-overlay"></div>
+            <div class="hero-content">
+                <h1 class="game-title">THE PILGRIMAGE</h1>
+                <p class="game-subtitle">"Only in death does our journey begin"</p>
+                <div class="bonfire-icon">🔥</div>
+                <button class="souls-btn" onclick="alert('May the flames guide thee...')">
+                    <span class="btn-text">TOUCH THE BONFIRE</span>
+                    <span class="btn-glow"></span>
+                </button>
+            </div>
+        </section>
+
+        <!-- Level 1: Undead Settlement -->
+        <section id="level1" class="section level locked">
+            <div class="section-corner top-left"></div>
+            <div class="section-corner top-right"></div>
+            <div class="section-corner bottom-left"></div>
+            <div class="section-corner bottom-right"></div>
+            <div class="level-badge">⚰️</div>
+            <h2 class="level-title">UNDEAD SETTLEMENT</h2>
+            <p class="level-quote">"The wretched crowd around flickering lights"</p>
+            <div class="level-objective">
+                <span class="objective-icon">🗝️</span>
+                <span class="objective-text">Find the Mortician's Key</span>
+            </div>
+            <div class="soul-count">
+                <span class="soul-icon">💀</span>
+                <span class="soul-value">0/3 Hollows Slain</span>
+            </div>
+        </section>
+
+        <!-- Level 2: Road of Sacrifices -->
+        <section id="level2" class="section level locked">
+            <div class="section-corner top-left"></div>
+            <div class="section-corner top-right"></div>
+            <div class="section-corner bottom-left"></div>
+            <div class="section-corner bottom-right"></div>
+            <div class="level-badge">🌙</div>
+            <h2 class="level-title">ROAD OF SACRIFICES</h2>
+            <p class="level-quote">"Gazing at the moon, they await their doom"</p>
+            <div class="level-objective">
+                <span class="objective-icon">🌿</span>
+                <span class="objective-text">Gather 5 Dreamcatcher Moss</span>
+            </div>
+            <div class="soul-count">
+                <span class="soul-icon">💀</span>
+                <span class="soul-value">0/5 Corvians Purged</span>
+            </div>
+        </section>
+
+        <!-- Level 3: Cathedral of the Deep -->
+        <section id="level3" class="section level locked">
+            <div class="section-corner top-left"></div>
+            <div class="section-corner top-right"></div>
+            <div class="section-corner bottom-left"></div>
+            <div class="section-corner bottom-right"></div>
+            <div class="level-badge">⛪</div>
+            <h2 class="level-title">CATHEDRAL OF THE DEEP</h2>
+            <p class="level-quote">"Holy knights, now deformed guardians"</p>
+            <div class="level-objective">
+                <span class="objective-icon">🔔</span>
+                <span class="objective-text">Ring the Belfry Bell</span>
+            </div>
+            <div class="soul-count">
+                <span class="soul-icon">💀</span>
+                <span class="soul-value">0/1 Deacons Pacified</span>
+            </div>
+        </section>
+
+        <!-- Level 4: Irithyll of the Boreal Valley -->
+        <section id="level4" class="section level locked">
+            <div class="section-corner top-left"></div>
+            <div class="section-corner top-right"></div>
+            <div class="section-corner bottom-left"></div>
+            <div class="section-corner bottom-right"></div>
+            <div class="level-badge">❄️</div>
+            <h2 class="level-title">IRITHYLL OF THE BOREAL VALLEY</h2>
+            <p class="level-quote">"A cold and gentle land, home of the Outrider Knights"</p>
+            <div class="level-objective">
+                <span class="objective-icon">🗡️</span>
+                <span class="objective-text">Acquire the Pontiff's Left Eye</span>
+            </div>
+            <div class="soul-count">
+                <span class="soul-icon">💀</span>
+                <span class="soul-value">0/2 Outriders Defeated</span>
+            </div>
+        </section>
+
+        <!-- Boss Section - Nameless King Arena -->
+        <section id="boss" class="section boss-section locked">
+            <div class="storm-effect"></div>
+            <div class="boss-badge">👑</div>
+            <h2 class="boss-title">THE NAMELESS KING</h2>
+            <p class="boss-quote">"He who fought the dragons, now hunts the gods"</p>
+            <div class="boss-arena">
+                <div class="clouds"></div>
+                <div class="lightning"></div>
+            </div>
+            <button class="souls-btn boss-btn" onclick="alert('Enter the mist...')">
+                <span class="btn-text">ENTER THE FOG GATE</span>
+                <span class="btn-glow"></span>
+            </button>
+        </section>
+    </main>
+
+    <!-- Boss Warning - "YOU DIED" style message -->
+    <div id="boss-banner" class="boss-banner hidden">
+        <div class="banner-content">
+            <span class="skull">💀</span>
+            <span class="warning-text">BOSS APPROACHING</span>
+            <span class="skull">💀</span>
+        </div>
+        <div class="banner-sub">"The Nameless King awaits"</div>
+    </div>
+
+    <!-- Floating Message System -->
+    <div id="message-system" class="message-system"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
